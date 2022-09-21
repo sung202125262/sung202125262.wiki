@@ -1,9 +1,9 @@
-1.install package and load shape
+# 1.install package and load shape
 
 ![load01](https://user-images.githubusercontent.com/112858141/191310081-f3f119e9-a7cc-47c3-90e9-9c57cde9de76.PNG)
 
 
-2. summary, plot
+# 2. summary, plot
 
 ![summary01](https://user-images.githubusercontent.com/112858141/191311459-956c5b21-8200-4245-9f27-3e0bf755f91e.PNG)
 ![plot01](https://user-images.githubusercontent.com/112858141/191311472-b2d1c6ee-fd97-4711-8552-ad59fb12b82f.PNG)
@@ -11,7 +11,7 @@
 ![plot03](https://user-images.githubusercontent.com/112858141/191311488-a29e4ce4-0b75-482a-9a9e-1c221c2cbc4f.PNG)
 ![plot04](https://user-images.githubusercontent.com/112858141/191311491-d98182a4-13a9-4f23-9a27-3cef033ff508.PNG)
 
-3.csvload
+## 3.csvload
 
 ![csvload01](https://user-images.githubusercontent.com/112858141/191311552-80fcba2d-8be0-432e-9730-478b7a34a430.PNG)
 
