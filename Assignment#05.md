@@ -9,11 +9,11 @@
 
 ![osm이랑 london 불러오기](https://user-images.githubusercontent.com/112858141/198924138-3407a23e-bf51-4805-bfc2-1b49318bb2ac.png)
 
-# 3. airbnb 불러와서 재투영 속성으로 추출(365일 , 위치로추출)
+# 3. airbnb 불러와서 재투영후 속성으로 추출(365일 , 위치로추출)
 
 ![list 365일추출](https://user-images.githubusercontent.com/112858141/198924181-196f98c6-8bae-4ff9-a730-9b44a7ef81a6.png)
 
-# 4. 런던지도와 osm, airbnb 위치를 이용하여 속성을 결합
+# 4. 런던지도와 osm을 결합, 런던지도와 airbnb를 결합
 
 ![airbnb랑 london결랍](https://user-images.githubusercontent.com/112858141/198924246-1f5730fb-78e4-4efc-8dfc-868f69bf5a2c.png)
 
